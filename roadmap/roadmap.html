@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GOGOVOAI – Roadmap Siêu Chi Tiết 2030</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/roadmap/roadmap.css" />
+    <link rel="stylesheet" href="/footer/footer.css" />
+    <link rel="stylesheet" href="/navbar/navbar.css" />
+  </head>
+  <body>
+    <header class="header-main">
+      <div class="container nav-bar">
+        <a href="/main/index.html" class="logo">GOGO<span>VOAI</span></a>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+
+        <nav class="nav-menu">
+          <a href="/Thư viện nghề nghiệp/library.html">Thư viện nghề nghiệp</a>
+          <a href="/Thị trường/thitruong.html">Thị trường</a>
+          <a href="/Thị trường/thitruong.html">Lộ trình</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1 class="text-gradient">Lộ Trình Từ Số 0 Đến Master</h1>
+        <p>
+          Chọn nhóm ngành bạn quan tâm để khám phá bản đồ kỹ năng chi tiết nhất.
+        </p>
+      </section>
+
+      <div id="roadmapHub"></div>
+    </main>
+
+    <div id="roadmapOverlay" class="roadmap-overlay">
+      <div class="overlay-inner">
+        <header class="overlay-header container">
+          <div class="header-info">
+            <span id="jobId" class="job-id-tag">#01</span>
+            <h2 id="jobName" class="text-gradient">Tên Ngành</h2>
+          </div>
+          <button id="closeBtn" class="close-overlay">&times;</button>
+        </header>
+
+        <div class="overlay-body container">
+          <div id="roadmapContent" class="roadmap-timeline"></div>
+        </div>
+      </div>
+    </div>
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column brand-col">
+            <h2 class="text-gradient">GOGOVOAI</h2>
+            <p class="description">
+              Nền tảng công nghệ giúp học sinh, sinh viên thấu hiểu bản thân và
+              kiến tạo lộ trình nghề nghiệp tương lai.
+            </p>
+            <div class="social-group">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Sản phẩm</h3>
+            <ul>
+              <li>
+                <a href="/Thư viện nghề nghiệp/library.html"
+                  >Thư viện nghề nghiệp</a
+                >
+              </li>
+              <li><a href="/Thị trường/thitruong.html">Thị trường</a></li>
+              <li><a href="/roadmap/roadmap.html">Lộ trình</a></li>
+              <li><a href="#">Tuyển dụng</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Về chúng tôi</h3>
+            <ul>
+              <li><a href="/Đội ngũ GOGOVOAI/sp.html">Đội ngũ GOGOVOI</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column newsletter-col">
+            <h3>Bản tin Career</h3>
+            <p class="sub-text">Cập nhật xu hướng nghề nghiệp mới nhất.</p>
+            <form class="sub-form" id="gogovoiForm">
+              <input type="email" placeholder="Email của bạn..." required />
+              <button type="submit" class="btn-accent">Đăng ký</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 GOGOVOAI. Crafted with passion for future careers.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="/roadmap/roadmap.js"></script>
+    <script src="/footer/footer.js"></script>
+    <script src="/navbar/navbar.js"></script>
+  </body>
+</html>

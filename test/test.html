@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GOGOVOAI – Phân Tích Thị Trường 2025-2030</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/navbar/navbar.css" />
+    <link rel="stylesheet" href="/footer/footer.css" />
+    <link rel="stylesheet" href="test.css" />
+  </head>
+  <body>
+    <header class="header-main">
+      <div class="container nav-bar">
+        <a href="/main/index.html" class="logo">GOGO<span>VOAI</span></a>
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+        <nav class="nav-menu">
+          <a href="/Thư viện nghề nghiệp/library.html">Thư viện nghề nghiệp</a>
+          <a href="/Thị trường/thitruong.html">Thị trường</a>
+          <a href="/roadmap/roadmap.html">Lộ trình</a>
+          <a href="#">Tuyển dụng</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="padding-top: 40px; padding-bottom: 60px">
+      <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 20px">
+        Xu hướng nghề nghiệp 2025 - 2030
+      </h1>
+
+      <div class="tabs-container" style="margin-bottom: 30px">
+        <button class="tab-btn active" data-category="all">Tất cả</button>
+        <button class="tab-btn" data-category="tech">CNTT & Dữ liệu</button>
+        <button class="tab-btn" data-category="hardware">Kỹ thuật cao</button>
+      </div>
+
+      <div id="careerGrid" class="career-grid"></div>
+
+      <h2 style="font-size: 2rem; margin-top: 50px; margin-bottom: 20px">
+        Ngành nghề có mức tăng trưởng đột phá
+      </h2>
+      <div id="breakthroughGrid" class="breakthrough-grid"></div>
+    </main>
+
+    <div id="careerDrawer" class="drawer">
+      <span class="close-drawer"><i class="fas fa-times"></i></span>
+      <div id="drawerContent"></div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <a href="#" class="logo">GOGO<span>VOAI</span></a>
+            <p style="margin-top: 15px; color: var(--text-sub)">
+              Kiến tạo hành trình sự nghiệp vững chắc cho thế hệ trẻ Việt Nam
+              trong kỷ nguyên AI.
+            </p>
+            <div class="social-links" style="margin-top: 20px">
+              <a
+                href="#"
+                style="
+                  margin-right: 15px;
+                  font-size: 1.2rem;
+                  color: var(--primary);
+                "
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" style="font-size: 1.2rem; color: var(--primary)"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Sản phẩm</h3>
+            <ul style="list-style: none; padding: 0; line-height: 2">
+              <li>
+                <a
+                  href="/Thư viện nghề nghiệp/library.html"
+                  style="text-decoration: none; color: var(--text-sub)"
+                  >Thư viện nghề nghiệp</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Thị trường/thitruong.html"
+                  style="text-decoration: none; color: var(--text-sub)"
+                  >Thị trường</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/roadmap/roadmap.html"
+                  style="text-decoration: none; color: var(--text-sub)"
+                  >Lộ trình</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  style="text-decoration: none; color: var(--text-sub)"
+                  >Tuyển dụng</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Về chúng tôi</h3>
+            <ul style="list-style: none; padding: 0; line-height: 2">
+              <li>
+                <a
+                  href="/Đội ngũ GOGOVOAI/sp.html"
+                  style="text-decoration: none; color: var(--text-sub)"
+                  >Đội ngũ GOGOVOI</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer-column newsletter-col">
+            <h3>Bản tin Career</h3>
+            <p
+              class="sub-text"
+              style="color: var(--text-sub); margin-bottom: 10px"
+            >
+              Cập nhật xu hướng nghề nghiệp mới nhất.
+            </p>
+            <form
+              class="sub-form"
+              id="gogovoiForm"
+              style="display: flex; gap: 10px"
+            >
+              <input
+                type="email"
+                placeholder="Email của bạn..."
+                required
+                style="
+                  padding: 10px;
+                  border: 1px solid #ccc;
+                  border-radius: 8px;
+                  flex: 1;
+                "
+              />
+              <button
+                type="submit"
+                class="btn-primary"
+                style="padding: 10px 20px; border-radius: 8px"
+              >
+                Đăng ký
+              </button>
+            </form>
+          </div>
+        </div>
+        <div
+          class="footer-bottom"
+          style="
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            text-align: center;
+            color: var(--text-sub);
+          "
+        >
+          <p>&copy; 2026 GOGOVOAI. Crafted with passion for future careers.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="test.js"></script>
+  </body>
+</html>

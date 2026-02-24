@@ -1,0 +1,321 @@
+:root {
+  --primary: #1a73e8;
+  --accent: #ff4757;
+  --text-main: #1d1d1f;
+  --text-sub: #51525d;
+  --bg-light: #f5f7fa;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+body {
+  background: var(--white);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary);
+  text-decoration: none;
+}
+.logo span {
+  color: var(--accent);
+}
+.nav-menu a {
+  text-decoration: none;
+  color: var(--text-sub);
+  margin: 0 15px;
+  font-weight: 600;
+}
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* HERO SECTION */
+.hero {
+  padding: 120px 0 80px;
+  background:
+    radial-gradient(circle at top right, #e8f0fe, transparent), var(--white);
+  text-align: center;
+}
+.hero-badge {
+  background: #e8f0fe;
+  color: var(--primary);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.text-gradient {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.subtitle {
+  color: var(--text-sub);
+  font-size: 1.2rem;
+  max-width: 750px;
+  margin: 25px auto 0;
+}
+
+/* TABS */
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+  overflow-x: auto;
+}
+.tabs {
+  display: flex;
+  gap: 10px;
+  background: #f1f3f4;
+  padding: 6px;
+  border-radius: 50px;
+}
+.tab-btn {
+  padding: 10px 22px;
+  border: none;
+  background: transparent;
+  border-radius: 40px;
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--text-sub);
+  transition: 0.3s;
+}
+.tab-btn.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 10px rgba(26, 115, 232, 0.2);
+}
+
+/* CAREER GRID */
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.career-item {
+  background: var(--bg-light);
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #eee;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+}
+.career-item:hover {
+  border-color: var(--primary);
+  transform: translateY(-5px);
+  background: white;
+}
+.career-item.active-item {
+  border-color: var(--accent);
+  background: #fff5f5;
+  box-shadow: 0 10px 20px rgba(255, 71, 87, 0.1);
+}
+
+/* RISK SECTION */
+.risk-card {
+  background: #1d1d1f;
+  color: white;
+  padding: 60px 40px;
+  border-radius: 30px;
+  text-align: center;
+  margin-top: 60px;
+}
+.risk-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+.risk-tag {
+  background: rgba(255, 71, 87, 0.1);
+  color: #ffbcbc;
+  border: 1px solid rgba(255, 71, 87, 0.3);
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+/* DRAWER */
+.career-drawer {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 500px;
+  height: 100%;
+  background: white;
+  z-index: 2000;
+  transition: 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+}
+.career-drawer.active {
+  right: 0;
+}
+.drawer-header {
+  padding: 30px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.drawer-inner {
+  padding: 30px;
+  overflow-y: auto;
+  height: calc(100% - 100px);
+}
+.drawer-section {
+  margin-bottom: 25px;
+}
+.drawer-section h4 {
+  color: var(--primary);
+  margin-bottom: 8px;
+  border-left: 4px solid var(--accent);
+  padding-left: 10px;
+  font-size: 1.1rem;
+}
+/* BREAKTHROUGH SECTION */
+.breakthrough {
+  padding: 80px 0;
+  background-color: var(--white);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 2.2rem;
+  font-weight: 800;
+  position: relative;
+  color: var(--text-main);
+}
+
+/* Tạo một đường gạch chân nhỏ dưới tiêu đề cho chuyên nghiệp */
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+/* GRID SYSTEM */
+.breakthrough-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* BREAKTHROUGH CARD STYLE */
+.break-card {
+  background: var(--white);
+  padding: 35px 30px;
+  border-radius: 24px;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hiệu ứng viền màu khi hover */
+.break-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: var(--accent);
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.break-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  border-color: rgba(26, 115, 232, 0.1);
+}
+
+.break-card:hover::before {
+  opacity: 1;
+}
+
+/* ICON STYLE */
+.break-card i {
+  font-size: 2.5rem;
+  color: var(--accent);
+  margin-bottom: 20px;
+  background: rgba(255, 71, 87, 0.1);
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.break-card:hover i {
+  background: var(--accent);
+  color: var(--white);
+  transform: rotate(-5deg) scale(1.1);
+}
+
+/* TEXT STYLE */
+.break-card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text-main);
+}
+
+.break-card p {
+  font-size: 0.95rem;
+  color: var(--text-sub);
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .career-drawer {
+    width: 100%;
+  }
+}

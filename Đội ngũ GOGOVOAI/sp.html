@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GOGOVOAI – Đội Ngũ Chuyên Gia</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/footer/footer.css" />
+    <link rel="stylesheet" href="/navbar/navbar.css" />
+    <link rel="stylesheet" href="sp.css" />
+  </head>
+
+  <body>
+    <header class="header-main">
+      <div class="container nav-bar">
+        <a href="/main/index.html" class="logo">GOGO<span>VOAI</span></a>
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <i class="fas fa-bars"></i>
+        </div>
+
+        <nav class="nav-menu">
+          <a href="/Thư viện nghề nghiệp/library.html">Thư viện nghề nghiệp</a>
+          <a href="/Thị trường/thitruong.html">Thị trường</a>
+          <a href="/Thị trường/thitruong.html">Lộ trình</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="team-section">
+        <div class="container">
+          <div class="section-header">
+            <h1 class="text-gradient">Đội Ngũ GOGOVOAI</h1>
+            <p>Chuyên gia đồng hành cùng lộ trình sự nghiệp của bạn</p>
+          </div>
+
+          <div class="team-grid">
+            <div class="member-card" onclick="handleCardClick(this)">
+              <div class="image-wrapper">
+                <img src="/Khoa.jpg" alt="Expert 1" />
+                <div class="info-overlay">
+                  <h3>Nguyễn Anh Khoa</h3>
+                  <p class="position">Tester - Researcher</p>
+                  <p class="bio">
+                    Chịu trách nghiệm tìm các tính năng bị lỗi, báo cáo lại cho
+                    dev Chịu trách nhiệm tìm kiếm, phân tích, tổng hợp thông tin
+                    từ nhiều nguồn
+                  </p>
+                  <div class="socials">
+                    <i class="fab fa-linkedin"></i>
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="member-card" onclick="handleCardClick(this)">
+              <div class="image-wrapper">
+                <img src="/TA.jpg" alt="Expert 2" />
+                <div class="info-overlay">
+                  <h3>Trương Tuấn Anh</h3>
+                  <p class="position">Developer</p>
+                  <p class="bio">Chịu trách nhiệm phát triển website</p>
+                  <div class="socials">
+                    <i class="fab fa-linkedin"></i>
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="member-card" onclick="handleCardClick(this)">
+              <div class="image-wrapper">
+                <img src="/Phuc.jpg" alt="Expert 3" />
+                <div class="info-overlay">
+                  <h3>Trần Phúc</h3>
+                  <p class="position">Idea</p>
+                  <p class="bio">
+                    Tìm kiếm, tổng hợp các chức năng thông qua AI
+                  </p>
+                  <div class="socials">
+                    <i class="fab fa-linkedin"></i>
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column brand-col">
+            <h2 class="text-gradient">GOGOVOAI</h2>
+            <p class="description">
+              Nền tảng công nghệ giúp học sinh, sinh viên thấu hiểu bản thân và
+              kiến tạo lộ trình nghề nghiệp tương lai.
+            </p>
+            <div class="social-group">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Sản phẩm</h3>
+            <ul>
+              <li>
+                <a href="/Thư viện nghề nghiệp/library.html"
+                  >Thư viện nghề nghiệp</a
+                >
+              </li>
+              <li><a href="/Thị trường/thitruong.html">Thị trường</a></li>
+              <li><a href="/roadmap/roadmap.html">Lộ trình</a></li>
+              <li><a href="#">Tuyển dụng</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Về chúng tôi</h3>
+            <ul>
+              <li><a href="/Đội ngũ GOGOVOAI/sp.html">Đội ngũ GOGOVOI</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column newsletter-col">
+            <h3>Bản tin Career</h3>
+            <p class="sub-text">Cập nhật xu hướng nghề nghiệp mới nhất.</p>
+            <form class="sub-form" id="gogovoiForm">
+              <input type="email" placeholder="Email của bạn..." required />
+              <button type="submit" class="btn-accent">Đăng ký</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 GOGOVOAI. Crafted with passion for future careers.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/footer/footer.js"></script>
+    <script src="/navbar/navbar.js"></script>
+    <script src="sp.js"></script>
+  </body>
+</html>
